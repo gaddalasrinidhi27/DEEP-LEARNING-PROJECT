@@ -16,3 +16,4 @@ IAM SRINIDHI INTERN ID CT04DR1683 DOMAIN DATA SCIENCE DURATION 4WEEKS MENTOR NEE
 
 *OUTPUT*
 
+[Image](https://github.com/user-attachments/assets/eb4bc308-0c4a-4462-a0fb-5d01bd9a6022)
